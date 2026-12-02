@@ -1,0 +1,45 @@
+pedido_id,data_pedido,cliente_id,produto,quantidade,valor_total,status
+501077,2026-10-30,1085,Rótulo Adesivo BOPP,5000,1935.73,faturado
+501078,2026-10-30,1042,Sleeve Termoencolhível,100000,67092.02,faturado
+501079,2026-10-30,1147,Rótulo In-Mold,10000,9620.68,faturado
+501080,2026-10-30,1093,Rótulo Adesivo BOPP,5000,2212.78,faturado
+501081,2026-10-30,1098,Rótulo Adesivo BOPP,50000,22441.90,faturado
+501082,2026-10-30,1121,Rótulo Papel Couché,5000,935.03,faturado
+501083,2026-10-30,1135,Etiqueta Térmica,100000,8477.72,faturado
+501084,2026-10-30,1015,Rótulo Adesivo BOPP,100000,43929.72,faturado
+501085,2026-10-30,1023,Etiqueta Térmica,100000,9781.01,faturado
+501086,2026-10-30,1074,Etiqueta Térmica,100000,9626.04,faturado
+501087,2026-10-30,1148,Rótulo In-Mold,20000,19103.41,faturado
+501088,2026-10-30,1128,Rótulo In-Mold,50000,43934.04,faturado
+501089,2026-10-30,1157,Rótulo Papel Couché,20000,3945.07,cancelado
+501090,2026-10-30,1007,Etiqueta Térmica,5000,471.37,faturado
+501091,2026-10-30,1158,Etiqueta Térmica,50000,4090.94,faturado
+501092,2026-10-30,1164,Rótulo Papel Couché,5000,925.31,faturado
+501093,2026-10-30,1066,Rótulo Adesivo BOPP,20000,8064.48,faturado
+501094,2026-10-30,1002,Rótulo Adesivo BOPP,20000,8133.49,faturado
+501095,2026-10-30,1158,Rótulo Adesivo BOPP,10000,3942.97,faturado
+501096,2026-10-30,1173,Etiqueta Térmica,50000,4767.53,faturado
+501097,2026-10-30,1124,Rótulo Papel Couché,50000,9705.70,faturado
+501098,2026-10-30,1086,Etiqueta Térmica,50000,4885.01,cancelado
+501099,2026-10-30,1134,Sleeve Termoencolhível,100000,67924.53,faturado
+501100,2026-10-30,1138,Rótulo Adesivo BOPP,10000,4265.01,faturado
+501101,2026-10-30,1091,Rótulo Adesivo BOPP,10000,4015.59,cancelado
+501102,2026-10-30,1097,Rótulo In-Mold,10000,8924.93,faturado
+501103,2026-10-30,1153,Rótulo Adesivo BOPP,20000,8744.85,faturado
+501104,2026-10-30,1009,Sleeve Termoencolhível,50000,29814.19,faturado
+501105,2026-10-30,1096,Etiqueta Térmica,20000,1697.81,faturado
+501106,2026-10-30,1029,Sleeve Termoencolhível,5000,3430.56,faturado
+501107,2026-10-30,1114,Rótulo In-Mold,5000,4663.14,faturado
+501108,2026-10-30,1040,Rótulo Papel Couché,20000,3905.02,faturado
+501109,2026-10-30,1135,Sleeve Termoencolhível,20000,12072.57,faturado
+501110,2026-10-30,1133,Rótulo Papel Couché,10000,1880.85,faturado
+501111,2026-10-30,1134,Rótulo Adesivo BOPP,5000,2020.61,cancelado
+501112,2026-10-30,1153,Rótulo Adesivo BOPP,20000,8344.35,cancelado
+501113,2026-10-30,1134,Sleeve Termoencolhível,5000,3300.41,faturado
+501114,2026-10-30,1054,Sleeve Termoencolhível,10000,6100.31,faturado
+501115,2026-10-30,1082,Etiqueta Térmica,5000,429.54,faturado
+501116,2026-10-30,1030,Rótulo Adesivo BOPP,100000,42500.86,faturado
+501117,2026-10-30,1139,Sleeve Termoencolhível,100000,62640.30,faturado
+501118,2026-10-30,1073,Rótulo In-Mold,10000,8221.44,faturado
+501119,2026-10-30,1087,Rótulo In-Mold,50000,40046.39,cancelado
+501120,2026-10-30,1173,Rótulo Adesivo BOPP,5000,2051.11,faturado
